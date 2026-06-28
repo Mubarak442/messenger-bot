@@ -1,0 +1,20 @@
+{
+  "name": "messenger-bot",
+  "version": "1.0.0",
+  "description": "A simple Facebook Messenger bot for customer service.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "messenger",
+    "bot",
+    "facebook",
+    "express"
+  ],
+  "author": "Manus AI",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
